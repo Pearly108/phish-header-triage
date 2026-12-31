@@ -1,0 +1,8 @@
+From: Cloud Receipts <receipts@example.org>
+Reply-To: receipts@example.org
+Return-Path: <receipts@example.org>
+Subject: Your monthly receipt
+Authentication-Results: mx.example.internal; spf=pass; dkim=pass; dmarc=pass
+Received: from mail.example.org (203.0.113.10) by mx.example.internal
+Content-Type: text/plain; charset="utf-8"
+Thanks for your payment. View your receipt at https://example.org/receipts/2026-12

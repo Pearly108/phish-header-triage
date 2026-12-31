@@ -1,0 +1,8 @@
+From: Billing Support <billing@vendor-portal.example>
+Reply-To: urgent-payments@pay-verify-login.example
+Return-Path: <bounce@mailer-relay.example>
+Subject: Overdue invoice #INV-9042 - confirm immediately
+Authentication-Results: mx.example.internal; spf=fail; dkim=fail; dmarc=fail
+Received: from relay1.example (198.51.100.24) by mx.example.internal
+Content-Type: text/plain; charset="utf-8"
+Your account is suspended. Review the invoice at http://pay-verify-login.example/auth?token=9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c
